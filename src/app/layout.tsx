@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Poppins, Lato } from 'next/font/google'
+import { GoogleTagManager } from '@next/third-parties/google'
 import Header from '@/components/layout/Header'
 import Footer from '@/components/layout/Footer'
 import FloatingCTA from '@/components/ui/FloatingCTA'
@@ -83,21 +84,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="fr" className={`${poppins.variable} ${lato.variable}`}>
-      <head>
-        <script
-          async
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-NQ8PWB7B"
-        />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-            `,
-          }}
-        />
-      </head>
+      <GoogleTagManager gtmId="GTM-NQ8PWB7B" />
       <body className="font-sans">
         <Header />
         <main>{children}</main>
