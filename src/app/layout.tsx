@@ -61,6 +61,11 @@ export const metadata: Metadata = {
       },
     ],
   },
+  icons: {
+    icon: [
+      { url: '/images/logo-reperefuite.png', type: 'image/png' },
+    ],
+  },
   robots: {
     index: true,
     follow: true,
