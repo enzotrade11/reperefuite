@@ -5,8 +5,8 @@ import { ArrowLeft } from 'lucide-react'
 import Image from 'next/image'
 
 export const metadata: Metadata = {
-  title: "Recherche de Fuite - Est Lyonnais : Toiture-Terrasse, Canalisation | RepereFuite",
-  description: "Intervention rapide pour recherche de fuite sans destruction dans l'Est Lyonnais : infiltration toiture-terrasse, canalisation, piscine à Bron, Saint-Priest, Meyzieu, Genas, Chassieu et Décines.",
+  title: "Recherche de Fuite - Est Lyonnais : Vénissieux, Bron, Saint-Priest | RepereFuite",
+  description: "Intervention rapide pour recherche de fuite sans destruction dans l'Est Lyonnais : infiltration toiture-terrasse à Vénissieux (69200), Bron, Saint-Priest, Meyzieu, Genas, Chassieu et Décines.",
 }
 
 export default function EstLyonnaisPage() {
@@ -506,7 +506,7 @@ export default function EstLyonnaisPage() {
               <div className="mt-12 overflow-hidden rounded-2xl shadow-md border border-gray-100 bg-white">
                 <Image
                   src="/images/intervention-est-lyon-toiture-terrasse.jpg"
-                  alt="Infiltration d'eau sur toiture-terrasse : déchirure de la bande de solin et ancien joint mastic fissuré dans l'Est Lyonnais"
+                  alt="Infiltration d'eau sur toiture-terrasse à Vénissieux (69200) : déchirure de la bande de solin et ancien joint mastic fissuré"
                   width={768}
                   height={1024}
                   className="w-full h-72 md:h-96 object-cover object-center m-0 hover:scale-105 transition-transform duration-500"
@@ -515,7 +515,7 @@ export default function EstLyonnaisPage() {
                 />
                 <div className="p-6 sm:p-8">
                   <h2 className="text-2xl font-bold text-gray-900 mt-0 mb-4 font-sora">
-                    🏢 Recherche de Fuite d&apos;Eau &amp; Infiltration sur Toiture-Terrasse dans l&apos;Est Lyonnais
+                    🏢 Recherche de Fuite d&apos;Eau &amp; Infiltration sur Toiture-Terrasse à Vénissieux (69200)
                   </h2>
                   <p className="mt-0">
                     Des auréoles au plafond après une averse, de la peinture qui cloque ou une humidité persistante sous un toit plat ? Sur une <strong>toiture-terrasse</strong>, l&apos;eau peut parcourir plusieurs mètres sous l&apos;isolant avant d&apos;apparaître à l&apos;intérieur. RepereFuite.fr intervient dans tout l&apos;<strong>Est Lyonnais</strong> pour réaliser une{' '}
@@ -586,7 +586,7 @@ export default function EstLyonnaisPage() {
 
                   <h3 className="font-bold text-lg text-gray-900 mt-6 mb-4">📍 Nos interventions toiture-terrasse dans l&apos;Est Lyonnais</h3>
                   <p className="mb-6">
-                    Nous intervenons rapidement pour les particuliers, entreprises et copropriétés dans tout l&apos;Est Lyonnais : <strong>Bron</strong>, <strong>Saint-Priest</strong>, <strong>Chassieu</strong>, <strong>Genas</strong>, <strong>Décines-Charpieu</strong>, <strong>Meyzieu</strong>, <strong>Vaulx-en-Velin</strong>, <strong>Villeurbanne</strong>, <strong>Jonage</strong>, <strong>Pusignan</strong>, <strong>Corbas</strong> et <strong>Mions</strong> — aussi bien pour une infiltration toiture que pour une{' '}
+                    Nous intervenons rapidement pour les particuliers, entreprises et copropriétés à <strong>Vénissieux (69200)</strong> et dans tout l&apos;Est Lyonnais : <strong>Bron</strong>, <strong>Saint-Priest</strong>, <strong>Chassieu</strong>, <strong>Genas</strong>, <strong>Décines-Charpieu</strong>, <strong>Meyzieu</strong>, <strong>Vaulx-en-Velin</strong>, <strong>Villeurbanne</strong>, <strong>Jonage</strong>, <strong>Pusignan</strong>, <strong>Corbas</strong> et <strong>Mions</strong> — aussi bien pour une infiltration toiture que pour une{' '}
                     <Link href="/recherche-fuite-habitation" className="text-secondary font-medium hover:underline">
                       recherche de fuite en habitation
                     </Link>.
@@ -597,7 +597,7 @@ export default function EstLyonnaisPage() {
                   </div>
 
                   <p className="font-semibold text-gray-800 mb-0 flex items-center gap-2">
-                    📞 Infiltration toiture-terrasse dans l&apos;Est Lyonnais ?{' '}
+                    📞 Infiltration toiture-terrasse à Vénissieux ou dans l&apos;Est Lyonnais ?{' '}
                     <Link href="/contact" className="text-accent underline font-bold hover:text-red-600 transition-colors">
                       Contactez RepereFuite au 07.85.43.24.08 !
                     </Link>
