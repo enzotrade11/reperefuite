@@ -5,8 +5,8 @@ import { ArrowLeft } from 'lucide-react'
 import Image from 'next/image'
 
 export const metadata: Metadata = {
-  title: "Recherche de Fuite - Est Lyonnais : Vénissieux, Bron, Saint-Priest | RepereFuite",
-  description: "Intervention rapide pour recherche de fuite sans destruction dans l'Est Lyonnais : infiltration toiture-terrasse à Vénissieux (69200), Bron, Saint-Priest, Meyzieu, Genas, Chassieu et Décines.",
+  title: "Recherche de Fuite - Est Lyonnais : Vénissieux, Saint-Pierre-de-Chandieu, Bron | RepereFuite",
+  description: "Intervention rapide pour recherche de fuite sans destruction dans l'Est Lyonnais : fuite enterrée après compteur à Saint-Pierre-de-Chandieu (69780), toiture-terrasse à Vénissieux (69200), Bron, Saint-Priest, Meyzieu et Genas.",
 }
 
 export default function EstLyonnaisPage() {
@@ -600,6 +600,110 @@ export default function EstLyonnaisPage() {
                     📞 Infiltration toiture-terrasse à Vénissieux ou dans l&apos;Est Lyonnais ?{' '}
                     <Link href="/contact" className="text-accent underline font-bold hover:text-red-600 transition-colors">
                       Contactez RepereFuite au 07.85.43.24.08 !
+                    </Link>
+                  </p>
+                </div>
+              </div>
+
+              {/* Intervention Saint-Pierre-de-Chandieu — Fuite enterrée après compteur */}
+              <div className="mt-12 overflow-hidden rounded-2xl shadow-md border border-gray-100 bg-white">
+                <Image
+                  src="/images/intervention-saint-pierre-de-chandieu-fuite-enterree.jpg"
+                  alt="Marquage au sol à 0,80 m de profondeur suite à une recherche de fuite enterrée après compteur à Saint-Pierre-de-Chandieu (69780)"
+                  width={600}
+                  height={800}
+                  className="w-full h-72 md:h-96 object-cover object-[50%_55%] m-0 hover:scale-105 transition-transform duration-500"
+                  sizes="(max-width: 768px) 100vw, 800px"
+                  quality={70}
+                />
+                <div className="p-6 sm:p-8">
+                  <h2 className="text-2xl font-bold text-gray-900 mt-0 mb-4 font-sora">
+                    📍 Recherche de Fuite Enterrée après Compteur à Saint-Pierre-de-Chandieu (69780)
+                  </h2>
+                  <p className="mt-0">
+                    Une <strong>surconsommation d&apos;eau</strong> détectée par votre distributeur, un compteur qui continue de tourner robinets fermés ou un affaissement d&apos;enrobé ? RepereFuite.fr est intervenu à <strong>Saint-Pierre-de-Chandieu (69780)</strong> pour une{' '}
+                    <Link href="/recherche-fuite-canalisation-enterree" className="text-secondary font-medium hover:underline">
+                      recherche de fuite sur canalisation enterrée après compteur
+                    </Link>{' '}
+                    suite à une{' '}
+                    <Link href="/surconsommation-eau-facture-elevee" className="text-secondary font-medium hover:underline">
+                      facture d&apos;eau anormalement élevée
+                    </Link>.
+                  </p>
+                  <p className="mb-6">
+                    Comme visible sur la photo ci-dessus, notre technicien a localisé et <strong>marqué à la peinture blanche</strong> la zone exacte de la fuite sous l&apos;allée en enrobé, à une profondeur de <strong>0,80&nbsp;mètre</strong>. Ce ciblage précis grâce à nos{' '}
+                    <Link href="/methodes-recherche-fuite" className="text-secondary font-medium hover:underline">
+                      méthodes non destructives
+                    </Link>{' '}
+                    évite de casser toute l&apos;entrée de la propriété et réduit considérablement le coût des travaux de terrassement et de réparation.
+                  </p>
+
+                  <h3 className="font-bold text-lg text-gray-900 mt-6 mb-4">🔍 Comment localisons-nous une fuite enterrée sous enrobé ?</h3>
+                  <ul className="list-none pl-0 space-y-4 my-6">
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">📡</span>
+                      <div>
+                        <strong>Traçage électromagnétique du réseau :</strong> Repérage du tracé exact et de la profondeur de la conduite d&apos;alimentation entre le compteur et l&apos;habitation (ici 0,80&nbsp;m).
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">💨</span>
+                      <div>
+                        <strong>Gaz traceur (azote-hydrogène) :</strong> Injection dans la canalisation isolée pour détecter précisément le point de sortie du gaz à travers le bitume, le béton ou la terre.
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">🎧</span>
+                      <div>
+                        <strong>Écoute acoustique au sol :</strong> Confirmation de la position exacte de la rupture sur le tuyau sous pression avant le marquage au sol.
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">📑</span>
+                      <div>
+                        <strong>Rapport technique &amp; loi Warsmann :</strong> Remise d&apos;un rapport complet avec photos et plan de localisation pour votre plombier, votre{' '}
+                        <Link href="/contact" className="text-secondary font-medium hover:underline">
+                          assurance habitation
+                        </Link>{' '}
+                        et votre demande de dégrèvement de facture d&apos;eau.
+                      </div>
+                    </li>
+                  </ul>
+
+                  <h3 className="font-bold text-lg text-gray-900 mt-6 mb-4">🏘️ Intervention à Saint-Pierre-de-Chandieu et communes voisines</h3>
+                  <p className="mb-6">
+                    Nous intervenons rapidement à <strong>Saint-Pierre-de-Chandieu (69780)</strong> et dans toutes les communes alentour de l&apos;Est Lyonnais et du Nord-Isère : <strong>Mions</strong>, <strong>Toussieu</strong>, <strong>Corbas</strong>, <strong>Saint-Priest</strong>, <strong>Saint-Bonnet-de-Mure</strong>, <strong>Saint-Laurent-de-Mure</strong>, <strong>Chaponnay</strong>, <strong>Feyzin</strong>, <strong>Heyrieux</strong>, <strong>Valencin</strong> et <strong>Grenay</strong>.
+                  </p>
+
+                  <h3 className="font-bold text-lg text-gray-900 mt-6 mb-4">🛠️ Toutes nos prestations de recherche de fuite</h3>
+                  <p className="mb-4">
+                    RepereFuite.fr couvre l&apos;ensemble des besoins de détection sans casse pour les particuliers, syndics et entreprises :
+                  </p>
+                  <ul className="list-none pl-0 grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6 text-base">
+                    <li>• <Link href="/recherche-fuite-canalisation-enterree" className="text-secondary font-medium hover:underline">Canalisation enterrée</Link></li>
+                    <li>• <Link href="/surconsommation-eau-facture-elevee" className="text-secondary font-medium hover:underline">Surconsommation &amp; facture élevée</Link></li>
+                    <li>• <Link href="/recherche-fuite-habitation" className="text-secondary font-medium hover:underline">Recherche de fuite habitation</Link></li>
+                    <li>• <Link href="/fuite-sous-dalle-encastree" className="text-secondary font-medium hover:underline">Fuite sous dalle &amp; encastrée</Link></li>
+                    <li>• <Link href="/recherche-fuite-chauffage" className="text-secondary font-medium hover:underline">Recherche de fuite chauffage</Link></li>
+                    <li>• <Link href="/degat-des-eaux-appartement" className="text-secondary font-medium hover:underline">Dégât des eaux appartement</Link></li>
+                    <li>• <Link href="/diagnostic-humidite" className="text-secondary font-medium hover:underline">Diagnostic humidité</Link></li>
+                    <li>• <Link href="/diagnostic-infiltration-toiture" className="text-secondary font-medium hover:underline">Infiltration toiture</Link></li>
+                    <li>• <Link href="/recherche-fuite-terrasse-lyon" className="text-secondary font-medium hover:underline">Fuite terrasse &amp; toit plat</Link></li>
+                    <li>• <Link href="/recherche-fuite-piscine" className="text-secondary font-medium hover:underline">Recherche de fuite piscine</Link></li>
+                    <li>• <Link href="/detection-fuite-piscine-enterree" className="text-secondary font-medium hover:underline">Canalisation piscine enterrée</Link></li>
+                    <li>• <Link href="/detection-fuite-piscine-lyon" className="text-secondary font-medium hover:underline">Détection fuite piscine Lyon</Link></li>
+                    <li>• <Link href="/methodes-recherche-fuite" className="text-secondary font-medium hover:underline">Nos méthodes sans destruction</Link></li>
+                    <li>• <Link href="/contact" className="text-secondary font-medium hover:underline">Demande de devis / intervention</Link></li>
+                  </ul>
+
+                  <div className="bg-primary/5 border border-primary/10 rounded-xl p-5 mb-6 text-gray-800 font-medium">
+                    💧 Fuite après compteur suspectée à Saint-Pierre-de-Chandieu ? Ne détruisez pas votre allée au hasard : nous marquons le point de fouille exact pour une réparation rapide et économique.
+                  </div>
+
+                  <p className="font-semibold text-gray-800 mb-0 flex items-center gap-2">
+                    📞 Besoin d&apos;un diagnostic à Saint-Pierre-de-Chandieu ou Mions ?{' '}
+                    <Link href="/contact" className="text-accent underline font-bold hover:text-red-600 transition-colors">
+                      Appelez RepereFuite au 07.85.43.24.08 !
                     </Link>
                   </p>
                 </div>
