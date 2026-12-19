@@ -5,8 +5,8 @@ import { ArrowLeft } from 'lucide-react'
 import Image from 'next/image'
 
 export const metadata: Metadata = {
-  title: "Recherche de Fuite - Ain-Sud (01) : Beynost, Miribel, Thil | RepereFuite",
-  description: "Intervention rapide pour recherche de fuite sans destruction et dégât des eaux en Ain-Sud (01) : Beynost, Miribel, Neyron, Thil (01120) et Ambérieu-en-Bugey.",
+  title: "Recherche de Fuite - Ain-Sud (01) : Mionnay, Beynost, Miribel, Thil | RepereFuite",
+  description: "Intervention rapide pour recherche de fuite sans destruction en Ain-Sud (01) : fuite enterrée après compteur à Mionnay (01390), dégât des eaux à Thil (01120), piscine à Beynost et Miribel.",
 }
 
 export default function AinSudPage() {
@@ -24,7 +24,7 @@ export default function AinSudPage() {
             </h1>
             <div className="prose prose-lg text-gray-600">
               <p>
-                RepereFuite intervient rapidement dans le sud de l'Ain, notamment vers Miribel, Beynost, Neyron, Thil et Ambérieu-en-Bugey, pour la recherche de vos fuites d'eau et diagnostics après dégât des eaux. Que ce soit sur une canalisation enterrée, un plafond humide ou en intérieur, nous utilisons des techniques d'inspection non destructives de pointe.
+                RepereFuite intervient rapidement dans le sud de l'Ain, notamment vers Miribel, Beynost, Neyron, Thil, Mionnay et Ambérieu-en-Bugey, pour la recherche de vos fuites d'eau, fuites enterrées après compteur et diagnostics après dégât des eaux. Que ce soit sur une canalisation enterrée, un plafond humide ou en intérieur, nous utilisons des techniques d'inspection non destructives de pointe.
               </p>
               
               <div className="mt-12 overflow-hidden rounded-2xl shadow-md border border-gray-100 bg-white">
@@ -204,6 +204,98 @@ export default function AinSudPage() {
 
                   <p className="font-semibold text-gray-800 mb-0 flex items-center gap-2">
                     📞 <Link href="/contact" className="text-accent underline font-bold hover:text-red-600 transition-colors">Demandez une intervention rapide à Thil au 07.85.43.24.08</Link>
+                  </p>
+                </div>
+              </div>
+
+              {/* Bloc 3 — Intervention Mionnay (01390) fuite enterrée après compteur */}
+              <div className="mt-16 overflow-hidden rounded-2xl shadow-md border border-gray-100 bg-white">
+                <Image
+                  src="/images/intervention-mionnay-fuite-enterree.jpg"
+                  alt="Contrôle du compteur d'eau lors d'une recherche de fuite enterrée après compteur à Mionnay (01390)"
+                  width={768}
+                  height={1024}
+                  className="w-full h-72 md:h-96 object-cover object-[50%_45%] m-0 hover:scale-105 transition-transform duration-500"
+                  sizes="(max-width: 768px) 100vw, 800px"
+                  quality={72}
+                />
+                <div className="p-6 sm:p-8">
+                  <h2 className="text-2xl font-bold text-gray-900 mt-0 mb-4 font-sora">
+                    📍 Recherche de Fuite Enterrée après Compteur à Mionnay (01390)
+                  </h2>
+                  <p className="mt-0">
+                    Un <strong>compteur d&apos;eau qui continue de tourner</strong> alors que toute votre installation intérieure est coupée ? Une <Link href="/surconsommation-eau-facture-elevee" className="text-secondary font-medium hover:underline">facture d&apos;eau anormalement élevée</Link> ou une zone humide inhabituelle dans le jardin ? RepereFuite.fr est intervenu sur la commune de <strong>Mionnay (01390)</strong> pour réaliser une <Link href="/recherche-fuite-canalisation-enterree" className="text-secondary font-medium hover:underline">recherche de fuite enterrée après compteur</Link> sans effectuer de tranchée inutile.
+                  </p>
+                  <p className="mb-6">
+                    Après contrôle de l&apos;index et de la molette de détection directement dans le regard du <strong>compteur d&apos;eau</strong> (comme illustré ci-dessus), la fuite active sur la conduite privée d&apos;alimentation a été confirmée. Nous avons ensuite localisé avec précision le point de rupture grâce à nos <Link href="/methodes-recherche-fuite" className="text-secondary font-medium hover:underline">méthodes non destructives</Link> afin de limiter l&apos;ouverture au strict nécessaire.
+                  </p>
+
+                  <h3 className="font-bold text-lg text-gray-900 mt-6 mb-4">🔍 Nos techniques de localisation après compteur à Mionnay</h3>
+                  <ul className="list-none pl-0 space-y-4 my-6">
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">📊</span>
+                      <div>
+                        <strong>Test d&apos;étanchéité au compteur d&apos;eau :</strong> Vérification de la mise en rotation du compteur robinets fermés pour confirmer une perte d&apos;eau sur la partie privative après compteur.
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">📡</span>
+                      <div>
+                        <strong>Traçage électromagnétique :</strong> Repérage du tracé exact et de la profondeur de la canalisation enterrée entre le regard de voirie et l&apos;habitation.
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">💨</span>
+                      <div>
+                        <strong>Gaz traceur (azote-hydrogène) :</strong> Localisation millimétrée de la fuite sous terre, gravier, enrobé, terrasse ou <Link href="/fuite-sous-dalle-encastree" className="text-secondary font-medium hover:underline">dalle béton</Link>.
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">🎧</span>
+                      <div>
+                        <strong>Écoute électro-acoustique :</strong> Détection au sol du bruit de l&apos;eau sous pression pour valider la position exacte avant marquage et réparation.
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">📑</span>
+                      <div>
+                        <strong>Rapport d&apos;expertise &amp; loi Warsmann :</strong> Remise d&apos;un rapport complet avec photos et localisation pour votre plombier, votre <Link href="/contact" className="text-secondary font-medium hover:underline">assurance habitation</Link> et votre demande de dégrèvement de facture d&apos;eau.
+                      </div>
+                    </li>
+                  </ul>
+
+                  <h3 className="font-bold text-lg text-gray-900 mt-6 mb-4">🏘️ Intervention à Mionnay et dans les communes voisines (01 / 69)</h3>
+                  <p className="mb-6">
+                    Nous intervenons rapidement à <strong>Mionnay (01390)</strong> et dans toutes les communes voisines de la Dombes et de l&apos;Ain-Sud : <strong>Tramoyes</strong>, <strong>Saint-André-de-Corcy</strong>, <strong>Civrieux</strong>, <strong>Saint-Marcel-en-Dombes</strong>, <strong>Les Échets</strong>, <strong>Montanay</strong>, <strong>Miribel</strong>, <strong>Beynost</strong>, <strong>Reyrieux</strong>, <strong>Sathonay-Village</strong> et <strong>Rillieux-la-Pape</strong>.
+                  </p>
+
+                  <h3 className="font-bold text-lg text-gray-900 mt-6 mb-4">🛠️ Toutes nos prestations de recherche de fuite</h3>
+                  <p className="mb-4">
+                    RepereFuite.fr intervient sans destruction pour l&apos;ensemble des pathologies liées à l&apos;eau :
+                  </p>
+                  <ul className="list-none pl-0 grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6 text-base">
+                    <li>• <Link href="/recherche-fuite-canalisation-enterree" className="text-secondary font-medium hover:underline">Canalisation enterrée</Link></li>
+                    <li>• <Link href="/surconsommation-eau-facture-elevee" className="text-secondary font-medium hover:underline">Surconsommation &amp; facture élevée</Link></li>
+                    <li>• <Link href="/recherche-fuite-habitation" className="text-secondary font-medium hover:underline">Recherche de fuite habitation</Link></li>
+                    <li>• <Link href="/fuite-sous-dalle-encastree" className="text-secondary font-medium hover:underline">Fuite sous dalle &amp; encastrée</Link></li>
+                    <li>• <Link href="/recherche-fuite-chauffage" className="text-secondary font-medium hover:underline">Recherche de fuite chauffage</Link></li>
+                    <li>• <Link href="/degat-des-eaux-appartement" className="text-secondary font-medium hover:underline">Dégât des eaux appartement</Link></li>
+                    <li>• <Link href="/diagnostic-humidite" className="text-secondary font-medium hover:underline">Diagnostic humidité</Link></li>
+                    <li>• <Link href="/diagnostic-infiltration-toiture" className="text-secondary font-medium hover:underline">Infiltration toiture</Link></li>
+                    <li>• <Link href="/recherche-fuite-terrasse-lyon" className="text-secondary font-medium hover:underline">Fuite terrasse &amp; toit plat</Link></li>
+                    <li>• <Link href="/recherche-fuite-piscine" className="text-secondary font-medium hover:underline">Recherche de fuite piscine</Link></li>
+                    <li>• <Link href="/detection-fuite-piscine-enterree" className="text-secondary font-medium hover:underline">Canalisation piscine enterrée</Link></li>
+                    <li>• <Link href="/detection-fuite-piscine-lyon" className="text-secondary font-medium hover:underline">Détection fuite piscine Lyon</Link></li>
+                    <li>• <Link href="/methodes-recherche-fuite" className="text-secondary font-medium hover:underline">Nos méthodes sans destruction</Link></li>
+                    <li>• <Link href="/contact" className="text-secondary font-medium hover:underline">Demande de devis / intervention</Link></li>
+                  </ul>
+
+                  <div className="bg-primary/5 border border-primary/10 rounded-xl p-5 mb-6 text-gray-800 font-medium">
+                    💧 Compteur d&apos;eau qui tourne en continu à Mionnay (01390) ? Évitez de creuser votre terrain au hasard : faites localiser précisément la fuite enterrée avec un rapport reconnu par les assurances.
+                  </div>
+
+                  <p className="font-semibold text-gray-800 mb-0 flex items-center gap-2">
+                    📞 <Link href="/contact" className="text-accent underline font-bold hover:text-red-600 transition-colors">Appelez RepereFuite au 07.85.43.24.08 pour une intervention à Mionnay !</Link>
                   </p>
                 </div>
               </div>
