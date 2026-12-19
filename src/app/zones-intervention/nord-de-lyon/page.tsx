@@ -5,8 +5,8 @@ import { ArrowLeft } from 'lucide-react'
 import Image from 'next/image'
 
 export const metadata: Metadata = {
-  title: "Recherche de Fuite - Nord de Lyon : Rillieux, Cailloux-sur-Fontaines | RepereFuite",
-  description: "Intervention rapide pour recherche de fuite sans destruction au Nord de Lyon : fuite après compteur à Cailloux-sur-Fontaines (69270), piscine à Rillieux-la-Pape et communes voisines.",
+  title: "Recherche de Fuite - Nord de Lyon : Curis-au-Mont-d'Or, Cailloux, Rillieux | RepereFuite",
+  description: "Intervention rapide pour recherche de fuite sans destruction au Nord de Lyon : fuite enterrée après compteur à Curis-au-Mont-d'Or (69250), Cailloux-sur-Fontaines (69270), piscine à Rillieux-la-Pape et Monts d'Or.",
 }
 
 export default function NordDeLyonPage() {
@@ -245,6 +245,98 @@ export default function NordDeLyonPage() {
 
                   <p className="font-semibold text-gray-800 mb-0 flex items-center gap-2">
                     📞 <Link href="/contact" className="text-accent underline font-bold hover:text-red-600 transition-colors">Contactez RepereFuite au 07.85.43.24.08 pour une intervention rapide</Link>
+                  </p>
+                </div>
+              </div>
+
+              {/* Bloc 4 — Intervention Curis-au-Mont-d'Or (69250) fuite enterrée après compteur */}
+              <div className="mt-12 overflow-hidden rounded-2xl shadow-md border border-gray-100 bg-white">
+                <Image
+                  src="/images/intervention-curis-au-mont-dor-fuite-enterree.jpg"
+                  alt="Regard technique et vannes de distribution lors d'une recherche de fuite enterrée après compteur à Curis-au-Mont-d'Or (69250)"
+                  width={600}
+                  height={800}
+                  className="w-full h-72 md:h-96 object-cover object-center m-0 hover:scale-105 transition-transform duration-500"
+                  sizes="(max-width: 768px) 100vw, 800px"
+                  quality={70}
+                />
+                <div className="p-6 sm:p-8">
+                  <h2 className="text-2xl font-bold text-gray-900 mt-0 mb-4 font-sora">
+                    📍 Recherche de Fuite Enterrée après Compteur à Curis-au-Mont-d&apos;Or (69250)
+                  </h2>
+                  <p className="mt-0">
+                    Une <Link href="/surconsommation-eau-facture-elevee" className="text-secondary font-medium hover:underline">surconsommation d&apos;eau sur votre facture</Link>, une baisse de pression ou un réseau privé suspecté de fuir ? RepereFuite.fr est intervenu à <strong>Curis-au-Mont-d&apos;Or (69250)</strong> pour réaliser une <Link href="/recherche-fuite-canalisation-enterree" className="text-secondary font-medium hover:underline">recherche de fuite enterrée après compteur</Link> sur un réseau d&apos;alimentation comportant plusieurs départs.
+                  </p>
+                  <p className="mb-6">
+                    Comme illustré sur la photo du <strong>regard technique</strong> ci-dessus, notre intervention a débuté par l&apos;<strong>isolement individuel des circuits</strong> à l&apos;aide des vannes d&apos;arrêt et la mise sous test de chaque canalisation enterrée (alimentation principale, arrosage, annexes). Cette approche méthodique basée sur nos <Link href="/methodes-recherche-fuite" className="text-secondary font-medium hover:underline">techniques sans destruction</Link> permet de cibler uniquement la branche défectueuse avant toute ouverture de tranchée.
+                  </p>
+
+                  <h3 className="font-bold text-lg text-gray-900 mt-6 mb-4">🔍 Nos méthodes de détection dans les Monts d&apos;Or</h3>
+                  <ul className="list-none pl-0 space-y-4 my-6">
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">🔧</span>
+                      <div>
+                        <strong>Isolement des branches &amp; mise en pression :</strong> Fermeture successive des vannes du regard après compteur pour identifier exactement le tronçon enterré qui fuit.
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">📡</span>
+                      <div>
+                        <strong>Traçage électromagnétique des réseaux :</strong> Repérage du parcours et de la profondeur des canalisations enterrées sur la propriété.
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">💨</span>
+                      <div>
+                        <strong>Gaz traceur (azote-hydrogène) :</strong> Injection dans le tuyau isolé pour localiser au centimètre près la rupture sous jardin, allée gravillonnée, enrobé ou <Link href="/fuite-sous-dalle-encastree" className="text-secondary font-medium hover:underline">dalle béton</Link>.
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">🎧</span>
+                      <div>
+                        <strong>Écoute électro-acoustique :</strong> Confirmation sonore de la fuite sous pression avant le marquage au sol de la zone à réparer.
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">📑</span>
+                      <div>
+                        <strong>Rapport d&apos;expertise &amp; loi Warsmann :</strong> Remise d&apos;un rapport complet avec photos pour votre plombier, votre <Link href="/contact" className="text-secondary font-medium hover:underline">assurance habitation</Link> et votre demande de dégrèvement de facture d&apos;eau.
+                      </div>
+                    </li>
+                  </ul>
+
+                  <h3 className="font-bold text-lg text-gray-900 mt-6 mb-4">🏘️ Zone d&apos;intervention à Curis-au-Mont-d&apos;Or et communes voisines</h3>
+                  <p className="mb-6">
+                    Nous intervenons rapidement à <strong>Curis-au-Mont-d&apos;Or (69250)</strong> et dans tout le secteur des Monts d&apos;Or et du Val de Saône : <strong>Albigny-sur-Saône</strong>, <strong>Saint-Germain-au-Mont-d&apos;Or</strong>, <strong>Poleymieux-au-Mont-d&apos;Or</strong>, <strong>Couzon-au-Mont-d&apos;Or</strong>, <strong>Saint-Romain-au-Mont-d&apos;Or</strong>, <strong>Neuville-sur-Saône</strong>, <strong>Fleurieu-sur-Saône</strong>, <strong>Fontaines-sur-Saône</strong>, <strong>Saint-Didier-au-Mont-d&apos;Or</strong>, <strong>Limonest</strong> et <strong>Chasselay</strong>.
+                  </p>
+
+                  <h3 className="font-bold text-lg text-gray-900 mt-6 mb-4">🛠️ Toutes nos prestations de recherche de fuite</h3>
+                  <p className="mb-4">
+                    RepereFuite.fr assure l&apos;ensemble des diagnostics de fuite d&apos;eau sans casse dans tout le Nord de Lyon :
+                  </p>
+                  <ul className="list-none pl-0 grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6 text-base">
+                    <li>• <Link href="/recherche-fuite-canalisation-enterree" className="text-secondary font-medium hover:underline">Canalisation enterrée</Link></li>
+                    <li>• <Link href="/surconsommation-eau-facture-elevee" className="text-secondary font-medium hover:underline">Surconsommation &amp; facture élevée</Link></li>
+                    <li>• <Link href="/recherche-fuite-habitation" className="text-secondary font-medium hover:underline">Recherche de fuite habitation</Link></li>
+                    <li>• <Link href="/fuite-sous-dalle-encastree" className="text-secondary font-medium hover:underline">Fuite sous dalle &amp; encastrée</Link></li>
+                    <li>• <Link href="/recherche-fuite-chauffage" className="text-secondary font-medium hover:underline">Recherche de fuite chauffage</Link></li>
+                    <li>• <Link href="/degat-des-eaux-appartement" className="text-secondary font-medium hover:underline">Dégât des eaux appartement</Link></li>
+                    <li>• <Link href="/diagnostic-humidite" className="text-secondary font-medium hover:underline">Diagnostic humidité</Link></li>
+                    <li>• <Link href="/diagnostic-infiltration-toiture" className="text-secondary font-medium hover:underline">Infiltration toiture</Link></li>
+                    <li>• <Link href="/recherche-fuite-terrasse-lyon" className="text-secondary font-medium hover:underline">Fuite terrasse &amp; toit plat</Link></li>
+                    <li>• <Link href="/recherche-fuite-piscine" className="text-secondary font-medium hover:underline">Recherche de fuite piscine</Link></li>
+                    <li>• <Link href="/detection-fuite-piscine-enterree" className="text-secondary font-medium hover:underline">Canalisation piscine enterrée</Link></li>
+                    <li>• <Link href="/detection-fuite-piscine-lyon" className="text-secondary font-medium hover:underline">Détection fuite piscine Lyon</Link></li>
+                    <li>• <Link href="/methodes-recherche-fuite" className="text-secondary font-medium hover:underline">Nos méthodes sans destruction</Link></li>
+                    <li>• <Link href="/contact" className="text-secondary font-medium hover:underline">Demande de devis / intervention</Link></li>
+                  </ul>
+
+                  <div className="bg-primary/5 border border-primary/10 rounded-xl p-5 mb-6 text-gray-800 font-medium">
+                    💧 Fuite enterrée après compteur à Curis-au-Mont-d&apos;Or ? Ne creusez pas au hasard dans votre propriété : faites isoler et localiser le point de fuite exact sans destruction.
+                  </div>
+
+                  <p className="font-semibold text-gray-800 mb-0 flex items-center gap-2">
+                    📞 <Link href="/contact" className="text-accent underline font-bold hover:text-red-600 transition-colors">Appelez RepereFuite au 07.85.43.24.08 pour une intervention dans les Monts d&apos;Or !</Link>
                   </p>
                 </div>
               </div>
