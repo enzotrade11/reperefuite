@@ -95,6 +95,70 @@ export default function EstLyonnaisPage() {
                   </p>
                 </div>
               </div>
+
+              {/* Intervention Jonage */}
+              <div className="mt-12 overflow-hidden rounded-2xl shadow-md border border-gray-100 bg-white">
+                <Image
+                  src="/images/intervention-jonage-canalisation-copropriete.jpg"
+                  alt="Recherche de fuite canalisation enterrée après compteur d'eau en copropriété à Jonage (69330)"
+                  width={750}
+                  height={1000}
+                  className="w-full h-64 md:h-80 object-cover m-0 hover:scale-105 transition-transform duration-500"
+                  sizes="(max-width: 768px) 100vw, 800px"
+                  quality={75}
+                />
+                <div className="p-6 sm:p-8">
+                  <h2 className="text-2xl font-bold text-gray-900 mt-0 mb-4 font-sora">
+                    Recherche de fuite canalisation enterrée en copropriété à Jonage (69330)
+                  </h2>
+                  <p className="mt-0">
+                    RepereFuite.fr est intervenu dans une <strong>copropriété à Jonage (69330)</strong> pour une{' '}
+                    <Link href="/recherche-fuite-canalisation-enterree" className="text-secondary font-medium hover:underline">
+                      recherche de fuite sur canalisation enterrée
+                    </Link>{' '}
+                    après compteur d&apos;eau. Suite à une{' '}
+                    <Link href="/surconsommation-eau-facture-elevee" className="text-secondary font-medium hover:underline">
+                      surconsommation d&apos;eau anormale
+                    </Link>{' '}
+                    constatée au niveau du regard extérieur, nous avons isolé et localisé la fuite sans tranchée ni terrassement inutile.
+                  </p>
+                  <p>
+                    Nous intervenons rapidement à <strong>Jonage</strong> et dans les communes voisines : <strong>Meyzieu</strong>, <strong>Décines-Charpieu</strong>, <strong>Pusignan</strong>, <strong>Jons</strong>, <strong>Genas</strong>, <strong>Chassieu</strong>, <strong>Beynost</strong> et <strong>Miribel</strong>.
+                  </p>
+
+                  <ul className="list-none pl-0 space-y-3 my-6">
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">💨</span>
+                      <div>
+                        <strong>Détection sans casse :</strong> Contrôle du réseau après compteur par{' '}
+                        <Link href="/methodes-recherche-fuite" className="text-secondary font-medium hover:underline">
+                          gaz traceur et écoute électro-acoustique
+                        </Link>{' '}
+                        pour cibler l&apos;emplacement exact sous terre ou sous enrobé.
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">🏢</span>
+                      <div>
+                        <strong>Spécial copropriété &amp; syndic :</strong> Localisation précise évitant de creuser l&apos;ensemble des parties communes ou des espaces verts.
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">📑</span>
+                      <div>
+                        <strong>Rapport assurance &amp; dégrèvement :</strong> Dossier technique complet avec photos remis au syndic pour l&apos;assurance et la réparation ciblée.
+                      </div>
+                    </li>
+                  </ul>
+
+                  <p className="font-semibold text-gray-800 mb-0">
+                    📞 Fuite après compteur ou réseau enterré à Jonage, Meyzieu ou Pusignan ?{' '}
+                    <Link href="/contact" className="text-accent underline font-bold hover:text-red-600 transition-colors">
+                      Contactez-nous pour un diagnostic rapide
+                    </Link>
+                  </p>
+                </div>
+              </div>
               
               <div className="mt-12 overflow-hidden rounded-2xl shadow-md border border-gray-100 bg-white">
                 <Image
