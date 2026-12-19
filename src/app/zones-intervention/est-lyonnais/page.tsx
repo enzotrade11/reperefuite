@@ -5,8 +5,8 @@ import { ArrowLeft } from 'lucide-react'
 import Image from 'next/image'
 
 export const metadata: Metadata = {
-  title: "Recherche de Fuite - Est Lyonnais | RepereFuite",
-  description: "Intervention rapide pour recherche de fuite sans destruction dans l'Est Lyonnais.",
+  title: "Recherche de Fuite - Est Lyonnais : Toiture-Terrasse, Canalisation | RepereFuite",
+  description: "Intervention rapide pour recherche de fuite sans destruction dans l'Est Lyonnais : infiltration toiture-terrasse, canalisation, piscine à Bron, Saint-Priest, Meyzieu, Genas, Chassieu et Décines.",
 }
 
 export default function EstLyonnaisPage() {
@@ -499,6 +499,108 @@ export default function EstLyonnaisPage() {
 
                   <p className="font-semibold text-gray-800 mb-0 flex items-center gap-2">
                     📞 Piscine qui se vide à Pusignan, Jonage ou Meyzieu ? <Link href="/contact" className="text-accent underline font-bold hover:text-red-600 transition-colors">Contactez-nous pour un diagnostic rapide !</Link>
+                  </p>
+                </div>
+              </div>
+              {/* Intervention Est Lyonnais — Infiltration toiture-terrasse */}
+              <div className="mt-12 overflow-hidden rounded-2xl shadow-md border border-gray-100 bg-white">
+                <Image
+                  src="/images/intervention-est-lyon-toiture-terrasse.jpg"
+                  alt="Infiltration d'eau sur toiture-terrasse : déchirure de la bande de solin et ancien joint mastic fissuré dans l'Est Lyonnais"
+                  width={768}
+                  height={1024}
+                  className="w-full h-72 md:h-96 object-cover object-center m-0 hover:scale-105 transition-transform duration-500"
+                  sizes="(max-width: 768px) 100vw, 800px"
+                  quality={75}
+                />
+                <div className="p-6 sm:p-8">
+                  <h2 className="text-2xl font-bold text-gray-900 mt-0 mb-4 font-sora">
+                    🏢 Recherche de Fuite d&apos;Eau &amp; Infiltration sur Toiture-Terrasse dans l&apos;Est Lyonnais
+                  </h2>
+                  <p className="mt-0">
+                    Des auréoles au plafond après une averse, de la peinture qui cloque ou une humidité persistante sous un toit plat ? Sur une <strong>toiture-terrasse</strong>, l&apos;eau peut parcourir plusieurs mètres sous l&apos;isolant avant d&apos;apparaître à l&apos;intérieur. RepereFuite.fr intervient dans tout l&apos;<strong>Est Lyonnais</strong> pour réaliser une{' '}
+                    <Link href="/recherche-fuite-terrasse-lyon" className="text-secondary font-medium hover:underline">
+                      recherche de fuite sur toiture-terrasse
+                    </Link>{' '}
+                    et un{' '}
+                    <Link href="/diagnostic-infiltration-toiture" className="text-secondary font-medium hover:underline">
+                      diagnostic d&apos;infiltration toiture
+                    </Link>{' '}
+                    précis et sans destruction.
+                  </p>
+                  <p className="mb-6">
+                    Comme illustré sur la photo ci-dessus, notre inspection technique a permis de mettre en évidence la cause directe du sinistre : une <strong>déchirure sur la bande de solin plissée (relevé d&apos;étanchéité)</strong> au niveau d&apos;un ancien colmatage au mastic dégradé et fissuré. Ce type de point faible laisse s&apos;infiltrer les eaux pluviales directement dans la structure et provoque à terme un{' '}
+                    <Link href="/degat-des-eaux-appartement" className="text-secondary font-medium hover:underline">
+                      dégât des eaux
+                    </Link>{' '}
+                    à l&apos;intérieur du bâtiment.
+                  </p>
+
+                  <h3 className="font-bold text-lg text-gray-900 mt-6 mb-4">🔍 Comment localisons-nous une infiltration sur toiture-terrasse ?</h3>
+                  <p className="mb-4">
+                    Pour identifier le point d&apos;entrée exact de l&apos;eau sur un toit-terrasse accessible ou inaccessible, nous combinons plusieurs{' '}
+                    <Link href="/methodes-recherche-fuite" className="text-secondary font-medium hover:underline">
+                      méthodes de recherche de fuite sans casse
+                    </Link>{' '}
+                    :
+                  </p>
+                  <ul className="list-none pl-0 space-y-4 my-6">
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">🔎</span>
+                      <div>
+                        <strong>Inspection visuelle des points singuliers :</strong> Contrôle minutieux des solins, relevés d&apos;étanchéité, acrotères, couvertines, lanterneaux et naissances d&apos;eaux pluviales (EP).
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">🟢</span>
+                      <div>
+                        <strong>Mise en eau &amp; colorant traceur (fluorescéine) :</strong> Test par zones pour reproduire la pluie et visualiser le cheminement exact de l&apos;infiltration.
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">💨</span>
+                      <div>
+                        <strong>Test fumigène (générateur de fumée) :</strong> Injection d&apos;une fumée sèche et inoffensive sous la membrane pour repérer les micro-fissures, déchirures ou raccords non étanches.
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">🌡️</span>
+                      <div>
+                        <strong>Caméra thermique &amp; humidimètre :</strong>{' '}
+                        <Link href="/diagnostic-humidite" className="text-secondary font-medium hover:underline">
+                          Diagnostic humidité
+                        </Link>{' '}
+                        des plafonds et de l&apos;isolant pour mesurer l&apos;étendue des zones gorgées d&apos;eau.
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">📑</span>
+                      <div>
+                        <strong>Rapport d&apos;expertise assurance :</strong> Dossier complet avec photos annotées (comme la déchirure du solin ci-dessus) pour guider l&apos;étancheur et faciliter la prise en charge par votre{' '}
+                        <Link href="/contact" className="text-secondary font-medium hover:underline">
+                          assurance habitation ou syndic
+                        </Link>.
+                      </div>
+                    </li>
+                  </ul>
+
+                  <h3 className="font-bold text-lg text-gray-900 mt-6 mb-4">📍 Nos interventions toiture-terrasse dans l&apos;Est Lyonnais</h3>
+                  <p className="mb-6">
+                    Nous intervenons rapidement pour les particuliers, entreprises et copropriétés dans tout l&apos;Est Lyonnais : <strong>Bron</strong>, <strong>Saint-Priest</strong>, <strong>Chassieu</strong>, <strong>Genas</strong>, <strong>Décines-Charpieu</strong>, <strong>Meyzieu</strong>, <strong>Vaulx-en-Velin</strong>, <strong>Villeurbanne</strong>, <strong>Jonage</strong>, <strong>Pusignan</strong>, <strong>Corbas</strong> et <strong>Mions</strong> — aussi bien pour une infiltration toiture que pour une{' '}
+                    <Link href="/recherche-fuite-habitation" className="text-secondary font-medium hover:underline">
+                      recherche de fuite en habitation
+                    </Link>.
+                  </p>
+
+                  <div className="bg-primary/5 border border-primary/10 rounded-xl p-5 mb-6 text-gray-800 font-medium">
+                    ⚠️ Une petite déchirure de solin ou un joint mastic fissuré suffit à gorger d&apos;eau l&apos;isolant d&apos;une toiture-terrasse. Un diagnostic ciblé évite la réfection complète de l&apos;étanchéité.
+                  </div>
+
+                  <p className="font-semibold text-gray-800 mb-0 flex items-center gap-2">
+                    📞 Infiltration toiture-terrasse dans l&apos;Est Lyonnais ?{' '}
+                    <Link href="/contact" className="text-accent underline font-bold hover:text-red-600 transition-colors">
+                      Contactez RepereFuite au 07.85.43.24.08 !
+                    </Link>
                   </p>
                 </div>
               </div>
