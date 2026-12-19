@@ -89,7 +89,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="fr" className={`${poppins.variable} ${lato.variable}`}>
-      <GoogleTagManager gtmId="GTM-WZ7NSVBC" />
+      <GoogleTagManager gtmId="GTM-WZ7NSV8C" />
       <body className="font-sans">
         <Header />
         <main>{children}</main>
