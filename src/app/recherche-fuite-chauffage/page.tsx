@@ -1,12 +1,11 @@
 import type { Metadata } from 'next'
 import AssurancesCarousel from '@/components/sections/AssurancesCarousel'
+import PageHero from '@/components/sections/PageHero'
 import {
   PhoneCall,
   CheckCircle2,
   MapPin,
   ShieldCheck,
-  Zap,
-  Star,
   FlaskConical,
   Headphones,
   Thermometer,
@@ -79,68 +78,40 @@ export default function RechercheFuiteChauffagePage() {
         ]}
       />
 
-      {/* Hero léger orienté conversion */}
-      <div className="bg-primary pb-12 pt-16 md:pt-24 border-b-8 border-secondary">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
-          <Badge
-            variant="outline"
-            className="text-white border-white/30 mb-6 bg-white/10 backdrop-blur-sm px-4 py-1.5 text-sm uppercase tracking-wider font-semibold"
+      {/* Hero avec le même fond bleu que les autres pages */}
+      <PageHero>
+        <Badge
+          variant="outline"
+          className="text-white border-white/30 mb-6 bg-white/10 backdrop-blur-sm px-4 py-1.5 text-sm uppercase tracking-wider font-semibold"
+        >
+          <Flame className="w-4 h-4 mr-2 text-secondary inline" />
+          Urgence Baisse de Pression Chauffage
+        </Badge>
+        <h1 className="font-sora text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
+          Recherche de fuite chauffage à <span className="text-secondary">Lyon</span> (Rhône, Ain, Isère)
+        </h1>
+        <p className="text-lg text-blue-100 leading-relaxed max-w-3xl mb-8">
+          Localisation précise sur vos circuits de chauffage et canalisations encastrées <strong>sans rien casser</strong>.{' '}
+          <strong>Rapport d’intervention détaillé pour les assurances</strong> inclus.
+        </p>
+
+        <div className="flex flex-wrap gap-4">
+          <Button
+            href={siteConfig.phoneTel}
+            variant="accent"
+            size="lg"
           >
-            <Flame className="w-4 h-4 mr-2 text-secondary inline" />
-            Urgence Baisse de Pression Chauffage
-          </Badge>
-          <h1 className="font-sora text-4xl sm:text-5xl font-black mb-6 leading-tight text-balance">
-            Recherche de fuite chauffage à <span className="text-secondary">Lyon</span> (Rhône, Ain, Isère)
-          </h1>
-          <p className="text-lg md:text-2xl text-blue-100 font-medium max-w-3xl mx-auto mb-10 leading-relaxed text-balance">
-            Localisation précise sur vos circuits de chauffage et canalisations encastrées <strong>sans rien casser</strong>.{' '}
-            <strong>Rapport d’intervention détaillé pour les assurances</strong> inclus.
-          </p>
-
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10">
-            <Button
-              href={siteConfig.phoneTel}
-              variant="accent"
-              size="lg"
-              className="w-full sm:w-auto text-xl px-8 py-5 shadow-xl shadow-secondary/20 hover:-translate-y-1 transition-transform"
-            >
-              <PhoneCall className="w-6 h-6 mr-2 animate-pulse" />
-              Appeler le {siteConfig.phoneDisplay}
-            </Button>
-            <Button
-              href="/contact"
-              variant="white"
-              size="lg"
-              className="w-full sm:w-auto"
-            >
-              Demander un devis gratuit
-            </Button>
-          </div>
-
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto border-t border-white/10 pt-10">
-            <div className="flex flex-col items-center">
-              <div className="flex gap-1 text-secondary mb-2">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 fill-current" />
-                ))}
-              </div>
-              <span className="text-sm font-semibold uppercase tracking-wider">Avis 5/5 Google</span>
-            </div>
-            <div className="flex flex-col items-center">
-              <Zap className="w-6 h-6 text-secondary mb-2" />
-              <span className="text-sm font-semibold uppercase tracking-wider">Intervention Rapide</span>
-            </div>
-            <div className="flex flex-col items-center">
-              <CheckCircle2 className="w-6 h-6 text-secondary mb-2" />
-              <span className="text-sm font-semibold uppercase tracking-wider">Zéro Casse</span>
-            </div>
-            <div className="flex flex-col items-center">
-              <MapPin className="w-6 h-6 text-secondary mb-2" />
-              <span className="text-sm font-semibold uppercase tracking-wider">50 km autour de Lyon</span>
-            </div>
-          </div>
+            <PhoneCall className="w-5 h-5 mr-2" />
+            Appeler le {siteConfig.phoneDisplay}
+          </Button>
+          <Button
+            href="/contact"
+            variant="white"
+          >
+            Demander un devis gratuit
+          </Button>
         </div>
-      </div>
+      </PageHero>
 
       <AssurancesCarousel />
 
