@@ -27,6 +27,74 @@ export default function EstLyonnaisPage() {
                 RepereFuite intervient rapidement dans tout l'Est Lyonnais pour vos besoins en recherche de fuite sans destruction.
                 Que ce soit pour une habitation, une piscine ou une canalisation enterrée, nos techniciens sont équipés des dernières technologies non destructives adaptées à votre environnement.
               </p>
+
+              {/* Intervention Chassieu */}
+              <div className="mt-12 overflow-hidden rounded-2xl shadow-md border border-gray-100 bg-white">
+                <Image
+                  src="/images/intervention-chassieu-canalisation-interieure.jpg"
+                  alt="Recherche de fuite canalisation intérieure par écoute acoustique Sewerin à Chassieu (69680)"
+                  width={800}
+                  height={600}
+                  className="w-full h-64 md:h-80 object-cover m-0 hover:scale-105 transition-transform duration-500"
+                  sizes="(max-width: 768px) 100vw, 800px"
+                  quality={80}
+                />
+                <div className="p-6 sm:p-8">
+                  <h2 className="text-2xl font-bold text-gray-900 mt-0 mb-4 font-sora">
+                    Recherche de fuite canalisation intérieure à Chassieu (69680)
+                  </h2>
+                  <p className="mt-0">
+                    RepereFuite.fr est intervenu à <strong>Chassieu (69680)</strong> pour une{' '}
+                    <Link href="/recherche-fuite-habitation" className="text-secondary font-medium hover:underline">
+                      recherche de fuite sur canalisation intérieure
+                    </Link>{' '}
+                    dans une salle de bain. Grâce à notre détecteur électro-acoustique professionnel <strong>Sewerin</strong> appliqué directement sur la robinetterie (mitigeur de douche), nous avons localisé précisément l&apos;origine de la fuite derrière la cloison, sur la{' '}
+                    <Link href="/fuite-sous-dalle-encastree" className="text-secondary font-medium hover:underline">
+                      canalisation encastrée
+                    </Link>
+                    , sans casser le carrelage.
+                  </p>
+                  <p>
+                    Nous intervenons rapidement à <strong>Chassieu</strong> et dans les communes voisines : <strong>Genas</strong>, <strong>Bron</strong>, <strong>Décines-Charpieu</strong>, <strong>Meyzieu</strong>, <strong>Saint-Priest</strong>, <strong>Vaulx-en-Velin</strong> et <strong>Villeurbanne</strong>.
+                  </p>
+
+                  <ul className="list-none pl-0 space-y-3 my-6">
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">🎧</span>
+                      <div>
+                        <strong>Écoute électro-acoustique :</strong>{' '}
+                        <Link href="/methodes-recherche-fuite" className="text-secondary font-medium hover:underline">
+                          Détection non destructive
+                        </Link>{' '}
+                        à travers les murs et cloisons pour cibler le point de fuite exact.
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">✅</span>
+                      <div>
+                        <strong>Zéro démolition inutile :</strong> Votre plombier n&apos;ouvre que la zone marquée, pour une réparation rapide et économique.
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">📑</span>
+                      <div>
+                        <strong>Rapport pour les assurances :</strong> Un rapport technique détaillé avec photos vous est remis pour votre dossier sinistre (MRH /{' '}
+                        <Link href="/degat-des-eaux-appartement" className="text-secondary font-medium hover:underline">
+                          dégât des eaux
+                        </Link>
+                        ).
+                      </div>
+                    </li>
+                  </ul>
+
+                  <p className="font-semibold text-gray-800 mb-0">
+                    📞 Fuite d&apos;eau intérieure à Chassieu, Genas ou Bron ?{' '}
+                    <Link href="/contact" className="text-accent underline font-bold hover:text-red-600 transition-colors">
+                      Contactez-nous pour un diagnostic rapide
+                    </Link>
+                  </p>
+                </div>
+              </div>
               
               <div className="mt-12 overflow-hidden rounded-2xl shadow-md border border-gray-100 bg-white">
                 <Image
