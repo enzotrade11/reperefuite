@@ -5,8 +5,8 @@ import { ArrowLeft } from 'lucide-react'
 import Image from 'next/image'
 
 export const metadata: Metadata = {
-  title: "Recherche de Fuite - Nord de Lyon | RepereFuite",
-  description: "Intervention rapide pour recherche de fuite sans destruction au Nord de Lyon.",
+  title: "Recherche de Fuite - Nord de Lyon : Rillieux, Cailloux-sur-Fontaines | RepereFuite",
+  description: "Intervention rapide pour recherche de fuite sans destruction au Nord de Lyon : fuite après compteur à Cailloux-sur-Fontaines (69270), piscine à Rillieux-la-Pape et communes voisines.",
 }
 
 export default function NordDeLyonPage() {
@@ -166,6 +166,85 @@ export default function NordDeLyonPage() {
 
                   <p className="font-semibold text-gray-800 mb-0 flex items-center gap-2">
                     📞 Infiltration toiture à Villefranche, Limas ou Gleizé ? <Link href="/contact" className="text-accent underline font-bold hover:text-red-600 transition-colors">Contactez-nous pour un diagnostic rapide !</Link>
+                  </p>
+                </div>
+              </div>
+              {/* Bloc 3 — Intervention Cailloux-sur-Fontaines (69270) fuite après compteur */}
+              <div className="mt-12 overflow-hidden rounded-2xl shadow-md border border-gray-100 bg-white">
+                <Image
+                  src="/images/intervention-cailloux-apres-compteur.jpg"
+                  alt="Détection de canalisation et recherche de fuite après compteur à 1,16 m de profondeur à Cailloux-sur-Fontaines (69270)"
+                  width={768}
+                  height={1024}
+                  className="w-full h-72 md:h-96 object-cover object-[50%_45%] m-0 hover:scale-105 transition-transform duration-500"
+                  sizes="(max-width: 768px) 100vw, 800px"
+                  quality={75}
+                />
+                <div className="p-6 sm:p-8">
+                  <h2 className="text-2xl font-bold text-gray-900 mt-0 mb-4 font-sora">
+                    📍 Recherche de Fuite après Compteur à Cailloux-sur-Fontaines (69270)
+                  </h2>
+                  <p className="mt-0">
+                    Une <strong>facture d'eau anormalement élevée</strong> ou un compteur qui tourne alors que tous vos robinets sont fermés ? Ce sont les signes typiques d'une <Link href="/surconsommation-eau-facture-elevee" className="text-secondary font-medium hover:underline">surconsommation d'eau due à une fuite après compteur</Link>. RepereFuite.fr est intervenu sur la commune de <strong>Cailloux-sur-Fontaines (69270)</strong> pour tracer et localiser une <Link href="/recherche-fuite-canalisation-enterree" className="text-secondary font-medium hover:underline">canalisation enterrée</Link> sans effectuer de tranchée inutile.
+                  </p>
+                  <p className="mb-6">
+                    Comme visible sur notre détecteur électromagnétique <strong>RepereFuite.fr</strong> ci-dessus (fréquence <strong>32,8&nbsp;kHz</strong>), le réseau d'alimentation a été suivi avec précision jusqu'à une profondeur de <strong>1,16&nbsp;mètre</strong>. Cette <Link href="/methodes-recherche-fuite" className="text-secondary font-medium hover:underline">détection sans destruction</Link> permet de repérer le tracé exact de la conduite avant toute ouverture ciblée et de limiter au maximum les travaux de terrassement.
+                  </p>
+
+                  <h3 className="font-bold text-lg text-gray-900 mt-6 mb-4">🔍 Nos techniques pour localiser une fuite après compteur</h3>
+                  <ul className="list-none pl-0 space-y-4 mb-6">
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">📡</span>
+                      <div>
+                        <strong>Détection électromagnétique &amp; traçage de réseau :</strong> Repérage précis du parcours et de la profondeur de la canalisation après compteur (jusqu'à 1,16&nbsp;m sur cette intervention à Cailloux-sur-Fontaines).
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">💨</span>
+                      <div>
+                        <strong>Gaz traceur (azote-hydrogène) :</strong> Localisation millimétrée des micro-fuites sous jardin, allée gravillonnée, enrobé ou <Link href="/fuite-sous-dalle-encastree" className="text-secondary font-medium hover:underline">sous dalle béton</Link>.
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">🎧</span>
+                      <div>
+                        <strong>Corrélation &amp; écoute acoustique :</strong> Détection du bruit généré par l'eau sous pression s'échappant du tuyau enterré entre le compteur et la maison.
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-3 text-xl leading-tight">📑</span>
+                      <div>
+                        <strong>Rapport technique complet :</strong> Remise d'un compte-rendu détaillé avec photos et plan de localisation pour votre plombier, votre <Link href="/contact" className="text-secondary font-medium hover:underline">assurance</Link> et vos démarches de dégrèvement (loi Warsmann).
+                      </div>
+                    </li>
+                  </ul>
+
+                  <h3 className="font-bold text-lg text-gray-900 mt-6 mb-4">🏘️ Zone d'intervention autour de Cailloux-sur-Fontaines</h3>
+                  <p className="mb-6">
+                    Nous intervenons rapidement à <strong>Cailloux-sur-Fontaines (69270)</strong> et dans toutes les communes voisines du Nord de Lyon et du Val de Saône : <strong>Fontaines-sur-Saône</strong>, <strong>Fontaines-Saint-Martin</strong>, <strong>Rochetaillée-sur-Saône</strong>, <strong>Fleurieu-sur-Saône</strong>, <strong>Sathonay-Village</strong>, <strong>Sathonay-Camp</strong>, <strong>Rillieux-la-Pape</strong>, <strong>Couzon-au-Mont-d'Or</strong>, <strong>Neuville-sur-Saône</strong> et <strong>Montanay</strong>.
+                  </p>
+
+                  <h3 className="font-bold text-lg text-gray-900 mt-6 mb-4">🛠️ Nos autres prestations de recherche de fuite</h3>
+                  <p className="mb-4">
+                    En complément de la recherche de fuite après compteur, notre équipe intervient pour tous vos diagnostics non destructifs :
+                  </p>
+                  <ul className="list-none pl-0 grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6 text-base">
+                    <li>• <Link href="/recherche-fuite-habitation" className="text-secondary font-medium hover:underline">Recherche de fuite habitation</Link></li>
+                    <li>• <Link href="/fuite-sous-dalle-encastree" className="text-secondary font-medium hover:underline">Fuite sous dalle ou encastrée</Link></li>
+                    <li>• <Link href="/recherche-fuite-chauffage" className="text-secondary font-medium hover:underline">Recherche de fuite chauffage</Link></li>
+                    <li>• <Link href="/diagnostic-humidite" className="text-secondary font-medium hover:underline">Diagnostic humidité &amp; infiltrations</Link></li>
+                    <li>• <Link href="/degat-des-eaux-appartement" className="text-secondary font-medium hover:underline">Dégât des eaux en appartement</Link></li>
+                    <li>• <Link href="/diagnostic-infiltration-toiture" className="text-secondary font-medium hover:underline">Infiltration toiture &amp; terrasse</Link></li>
+                    <li>• <Link href="/recherche-fuite-piscine" className="text-secondary font-medium hover:underline">Recherche de fuite piscine</Link></li>
+                    <li>• <Link href="/methodes-recherche-fuite" className="text-secondary font-medium hover:underline">Toutes nos méthodes sans casse</Link></li>
+                  </ul>
+
+                  <div className="bg-primary/5 border border-primary/10 rounded-xl p-5 mb-6 text-gray-800 font-medium">
+                    💧 Compteur qui tourne en continu ou surconsommation d'eau à Cailloux-sur-Fontaines ? Ne creusez pas au hasard dans votre terrain : faites localiser précisément la canalisation et la fuite sans destruction.
+                  </div>
+
+                  <p className="font-semibold text-gray-800 mb-0 flex items-center gap-2">
+                    📞 <Link href="/contact" className="text-accent underline font-bold hover:text-red-600 transition-colors">Contactez RepereFuite au 07.85.43.24.08 pour une intervention rapide</Link>
                   </p>
                 </div>
               </div>
