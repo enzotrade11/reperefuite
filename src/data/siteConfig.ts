@@ -90,6 +90,7 @@ export const navLinks = [
     href: "/recherche-fuite-habitation",
     dropdown: [
       { label: "Recherche de fuite habitation", href: "/recherche-fuite-habitation" },
+      { label: "Recherche de fuite chauffage", href: "/recherche-fuite-chauffage" },
       { label: "Infiltration toiture terrasse", href: "/recherche-fuite-terrasse-lyon" },
     ]
   },
